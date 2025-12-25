@@ -1,0 +1,31 @@
+/*
+Theme Name: Dyat
+Theme URI: https://wowtheme7.com/wp/dyat/
+Author: wowtheme7
+Author URI: https://themeforest.net/user/wowtheme7
+Description: Dyat – Its unique features and functionalities make it the ideal solution for websites dedicated to Game NFT and other businesses related to Service. The theme is well suited for all types of Game services: NFT, Finance, long range It service, small prop, Business and investment service.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: dyat
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+Tested up to: 5.8
+Requires PHP: 7.1
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+
+Dyat is based on Underscores https://underscores.me/, (C) 2012-2017 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+
+Normalizing styles have been helped along thanks to the fine work of
+Nicolas Gallagher and Jonathan Neal https://necolas.github.io/normalize.css/
+*/
+
+.feedback-list-slider.swiper-initialized.swiper-horizontal.swiper-pointer-events.swiper-watch-progress.swiper-thumbs {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.feedback-list-slider .swiper-slide-active .feedback-list img {
+    border-radius: 50%;
+}
